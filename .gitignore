@@ -1,0 +1,11 @@
+/.hf-venv/
+/bin/
+/models/
+*.gguf
+*.zip
+*.log
+*.pid
+/server-path.txt
+.env
+.env.*
+__pycache__/
