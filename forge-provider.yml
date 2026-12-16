@@ -1,0 +1,17 @@
+- id: agent-default-model
+  config:
+    provider: forge-strata
+    model: qwen4-35b-a3b-gsq-rco-iq3_xxs
+- id: llm-pi-ai
+  config:
+    providers:
+      forge-strata:
+        apiKeyEnv: FORGE_LOCAL_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:18081/v1
+        compat:
+          supportsDeveloperRole: false
+        models:
+          - id: qwen4-35b-a3b-gsq-rco-iq3_xxs
+            contextWindow: 32768
+            maxTokens: 4096
